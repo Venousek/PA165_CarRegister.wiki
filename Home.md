@@ -15,3 +15,5 @@ Aplikácia eviduje vozidlá vo vozovom parku imaginárnej organizácie. Pre kaž
 Class diagram (already having junction table instead of simple many-to-many connections):
 
 ![ER diagram](https://github.com/Venousek/PA165_CarRegister/blob/master/er_diagram.png)
+
+The "fuel" in Car entity will be enum (Gasoline, Diesel), "role" of User entity will also be enum (admin, employee). Attribute "visited" in entity ServiceInterval will be null, meaning the car was not (yet) in the garage for the service check in this service interval. When the car goes to service, "visited" is then set to current date.
