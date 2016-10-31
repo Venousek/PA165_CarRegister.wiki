@@ -14,7 +14,7 @@ Aplikácia eviduje vozidlá vo vozovom parku imaginárnej organizácie. Pre kaž
 
 Use case diagram:
 
-![Use case diagram](https://cloud.githubusercontent.com/assets/4542110/19871182/1e5e8ff8-9fb4-11e6-99dc-26e7e0408a29.png)
+![Use case diagram](https://github.com/Venousek/PA165_CarRegister/blob/master/use-case.png)
 
 Class diagram (already having junction table instead of simple many-to-many connections):
 
